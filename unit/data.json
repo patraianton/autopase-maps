@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-05T07:25:07Z",
+ "built_at": "2026-12-05T17:25:04Z",
  "today": "2026-12-05",
  "paid_until": "2026-12-04",
  "pay_since": "2026-11-17",
@@ -39,7 +39,7 @@
    "garage": 0,
    "offer": 0,
    "report_open": 0,
-   "free": 0,
+   "free": 1,
    "price_tap": 0,
    "pay_page": 0,
    "pay_click": 0,
