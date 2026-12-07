@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-07T07:25:07Z",
- "today": "2026-12-07",
+ "built_at": "2026-12-07T22:25:02Z",
+ "today": "2026-12-08",
  "paid_until": "2026-12-06",
  "pay_since": "2026-11-17",
  "campaigns": [
@@ -443,6 +443,24 @@
   },
   {
    "d": "2026-12-07",
+   "imp": 0,
+   "clicks": 0,
+   "cost": 0.0,
+   "people": 0,
+   "select": 0,
+   "search": 0,
+   "saw": 0,
+   "garage": 0,
+   "offer": 0,
+   "report_open": 0,
+   "free": 0,
+   "price_tap": 0,
+   "pay_page": 0,
+   "pay_click": 0,
+   "paid": 0
+  },
+  {
+   "d": "2026-12-08",
    "imp": 0,
    "clicks": 0,
    "cost": 0.0,
