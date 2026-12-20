@@ -1,10 +1,10 @@
 {
- "built_at": "2026-12-19T07:20:02Z",
+ "built_at": "2026-12-20T07:20:01Z",
  "weeks": [
   {
-   "start": "2026-12-11T22:00:00Z",
-   "end": "2026-12-18T22:00:00Z",
-   "label": "12.12–18.12",
+   "start": "2026-12-12T22:00:00Z",
+   "end": "2026-12-19T22:00:00Z",
+   "label": "13.12–19.12",
    "live": {
     "started": 0,
     "saw": 0,
@@ -67,9 +67,9 @@
    }
   },
   {
-   "start": "2026-12-04T22:00:00Z",
-   "end": "2026-12-11T22:00:00Z",
-   "label": "05.12–11.12",
+   "start": "2026-12-05T22:00:00Z",
+   "end": "2026-12-12T22:00:00Z",
+   "label": "06.12–12.12",
    "live": {
     "started": 0,
     "saw": 0,
@@ -132,9 +132,9 @@
    }
   },
   {
-   "start": "2026-11-27T22:00:00Z",
-   "end": "2026-12-04T22:00:00Z",
-   "label": "28.11–04.12",
+   "start": "2026-11-28T22:00:00Z",
+   "end": "2026-12-05T22:00:00Z",
+   "label": "29.11–05.12",
    "live": {
     "started": 0,
     "saw": 0,
@@ -197,28 +197,28 @@
    }
   },
   {
-   "start": "2026-11-20T22:00:00Z",
-   "end": "2026-11-27T22:00:00Z",
-   "label": "21.11–27.11",
+   "start": "2026-11-21T22:00:00Z",
+   "end": "2026-11-28T22:00:00Z",
+   "label": "22.11–28.11",
    "live": {
-    "started": 28,
-    "saw": 28,
-    "saved": 5,
-    "razbor_or_pdf": 5,
-    "email": 1,
+    "started": 16,
+    "saw": 16,
+    "saved": 1,
+    "razbor_or_pdf": 1,
+    "email": 0,
     "orders_any": 0,
     "paid_live": 0,
-    "returned_ph": 1
+    "returned_ph": 0
    },
    "live_garage": {
-    "started": 28,
-    "saw": 28,
-    "saved": 5,
-    "razbor_or_pdf": 5,
-    "email": 1,
+    "started": 16,
+    "saw": 16,
+    "saved": 1,
+    "razbor_or_pdf": 1,
+    "email": 0,
     "orders_any": 0,
     "paid_live": 0,
-    "returned_ph": 1
+    "returned_ph": 0
    },
    "live_catalog": {
     "started": 0,
@@ -231,24 +231,24 @@
     "returned_ph": 0
    },
    "live_lv": {
-    "started": 27,
-    "saw": 27,
-    "saved": 5,
-    "razbor_or_pdf": 5,
-    "email": 1,
+    "started": 15,
+    "saw": 15,
+    "saved": 1,
+    "razbor_or_pdf": 1,
+    "email": 0,
     "orders_any": 0,
     "paid_live": 0,
-    "returned_ph": 1
+    "returned_ph": 0
    },
    "live_lv_garage": {
-    "started": 27,
-    "saw": 27,
-    "saved": 5,
-    "razbor_or_pdf": 5,
-    "email": 1,
+    "started": 15,
+    "saw": 15,
+    "saved": 1,
+    "razbor_or_pdf": 1,
+    "email": 0,
     "orders_any": 0,
     "paid_live": 0,
-    "returned_ph": 1
+    "returned_ph": 0
    },
    "live_lv_catalog": {
     "started": 0,
@@ -262,139 +262,139 @@
    }
   },
   {
-   "start": "2026-11-13T22:00:00Z",
-   "end": "2026-11-20T22:00:00Z",
-   "label": "14.11–20.11",
+   "start": "2026-11-14T22:00:00Z",
+   "end": "2026-11-21T22:00:00Z",
+   "label": "15.11–21.11",
    "live": {
-    "started": 294,
-    "saw": 284,
+    "started": 244,
+    "saw": 238,
     "saved": 32,
-    "razbor_or_pdf": 27,
-    "email": 2,
-    "orders_any": 0,
-    "paid_live": 0,
-    "returned_ph": 10
-   },
-   "live_garage": {
-    "started": 203,
-    "saw": 200,
-    "saved": 27,
-    "razbor_or_pdf": 27,
-    "email": 2,
-    "orders_any": 0,
-    "paid_live": 0,
-    "returned_ph": 9
-   },
-   "live_catalog": {
-    "started": 91,
-    "saw": 84,
-    "saved": 5,
-    "razbor_or_pdf": 0,
-    "email": 0,
-    "orders_any": 0,
-    "paid_live": 0,
-    "returned_ph": 1
-   },
-   "live_lv": {
-    "started": 199,
-    "saw": 193,
-    "saved": 24,
-    "razbor_or_pdf": 21,
+    "razbor_or_pdf": 29,
     "email": 2,
     "orders_any": 0,
     "paid_live": 0,
     "returned_ph": 8
    },
-   "live_lv_garage": {
-    "started": 139,
-    "saw": 138,
-    "saved": 21,
-    "razbor_or_pdf": 21,
+   "live_garage": {
+    "started": 185,
+    "saw": 183,
+    "saved": 29,
+    "razbor_or_pdf": 29,
     "email": 2,
     "orders_any": 0,
     "paid_live": 0,
-    "returned_ph": 7
+    "returned_ph": 8
    },
-   "live_lv_catalog": {
-    "started": 60,
+   "live_catalog": {
+    "started": 59,
     "saw": 55,
     "saved": 3,
     "razbor_or_pdf": 0,
     "email": 0,
     "orders_any": 0,
     "paid_live": 0,
-    "returned_ph": 1
-   }
-  },
-  {
-   "start": "2026-11-06T22:00:00Z",
-   "end": "2026-11-13T22:00:00Z",
-   "label": "07.11–13.11",
-   "live": {
-    "started": 452,
-    "saw": 430,
-    "saved": 32,
-    "razbor_or_pdf": 31,
+    "returned_ph": 0
+   },
+   "live_lv": {
+    "started": 170,
+    "saw": 166,
+    "saved": 24,
+    "razbor_or_pdf": 23,
+    "email": 2,
+    "orders_any": 0,
+    "paid_live": 0,
+    "returned_ph": 6
+   },
+   "live_lv_garage": {
+    "started": 132,
+    "saw": 131,
+    "saved": 23,
+    "razbor_or_pdf": 23,
+    "email": 2,
+    "orders_any": 0,
+    "paid_live": 0,
+    "returned_ph": 6
+   },
+   "live_lv_catalog": {
+    "started": 38,
+    "saw": 35,
+    "saved": 1,
+    "razbor_or_pdf": 0,
     "email": 0,
     "orders_any": 0,
     "paid_live": 0,
-    "returned_ph": 18
+    "returned_ph": 0
+   }
+  },
+  {
+   "start": "2026-11-07T22:00:00Z",
+   "end": "2026-11-14T22:00:00Z",
+   "label": "08.11–14.11",
+   "live": {
+    "started": 447,
+    "saw": 424,
+    "saved": 28,
+    "razbor_or_pdf": 26,
+    "email": 1,
+    "orders_any": 0,
+    "paid_live": 0,
+    "returned_ph": 16
    },
    "live_garage": {
     "started": 238,
-    "saw": 231,
+    "saw": 230,
     "saved": 21,
     "razbor_or_pdf": 21,
-    "email": 0,
+    "email": 1,
     "orders_any": 0,
     "paid_live": 0,
     "returned_ph": 12
    },
    "live_catalog": {
-    "started": 214,
-    "saw": 199,
-    "saved": 11,
-    "razbor_or_pdf": 10,
+    "started": 209,
+    "saw": 194,
+    "saved": 7,
+    "razbor_or_pdf": 5,
     "email": 0,
     "orders_any": 0,
     "paid_live": 0,
-    "returned_ph": 6
+    "returned_ph": 4
    },
    "live_lv": {
-    "started": 272,
-    "saw": 263,
+    "started": 285,
+    "saw": 275,
     "saved": 20,
-    "razbor_or_pdf": 19,
-    "email": 0,
+    "razbor_or_pdf": 18,
+    "email": 1,
     "orders_any": 0,
     "paid_live": 0,
-    "returned_ph": 10
+    "returned_ph": 13
    },
    "live_lv_garage": {
-    "started": 142,
-    "saw": 138,
-    "saved": 13,
-    "razbor_or_pdf": 13,
-    "email": 0,
+    "started": 149,
+    "saw": 145,
+    "saved": 14,
+    "razbor_or_pdf": 14,
+    "email": 1,
     "orders_any": 0,
     "paid_live": 0,
-    "returned_ph": 9
+    "returned_ph": 11
    },
    "live_lv_catalog": {
-    "started": 130,
-    "saw": 125,
-    "saved": 7,
-    "razbor_or_pdf": 6,
+    "started": 136,
+    "saw": 130,
+    "saved": 6,
+    "razbor_or_pdf": 4,
     "email": 0,
     "orders_any": 0,
     "paid_live": 0,
-    "returned_ph": 1
+    "returned_ph": 2
    }
   }
  ],
  "h012": {
-  "day": "2026-12-18",
-  "until": "2026-12-18T22:00:00+00:00",
+  "day": "2026-12-19",
+  "until": "2026-12-19T22:00:00+00:00",
   "h2": {
    "started": 290,
    "live_started": 167,
@@ -479,7 +479,7 @@
   },
   "min_live": 159,
   "need": 258,
-  "eta": "2027-01-13T02:16:38Z",
+  "eta": "2027-01-14T17:13:14Z",
   "stop": false,
   "split_broken": false
  },
@@ -545,7 +545,7 @@
    "email": 1,
    "paid_live": 0
   },
-  "people_until": "2026-12-18T22:00:00+00:00"
+  "people_until": "2026-12-19T22:00:00+00:00"
  },
  "quota123": {
   "ok": true,
@@ -1133,62 +1133,6 @@
     "r1": 0,
     "r2": 10,
     "paid": 0
-   },
-   {
-    "day": "2026-12-06",
-    "entry": "act-page",
-    "r1": 1,
-    "r2": 7,
-    "paid": 0
-   },
-   {
-    "day": "2026-12-06",
-    "entry": "article-field",
-    "r1": 0,
-    "r2": 8,
-    "paid": 0
-   },
-   {
-    "day": "2026-12-06",
-    "entry": "car-card",
-    "r1": 0,
-    "r2": 6,
-    "paid": 0
-   },
-   {
-    "day": "2026-12-06",
-    "entry": "local-garage",
-    "r1": 0,
-    "r2": 2,
-    "paid": 0
-   },
-   {
-    "day": "2026-12-06",
-    "entry": "report",
-    "r1": 3,
-    "r2": 4,
-    "paid": 0
-   },
-   {
-    "day": "2026-12-06",
-    "entry": "select-home",
-    "r1": 0,
-    "r2": 1,
-    "paid": 0
-   },
-   {
-    "day": "2026-12-06",
-    "entry": "tool-csdd",
-    "r1": 0,
-    "r2": 4,
-    "paid": 0
-   },
-   {
-    "day": "2026-12-06",
-    "entry": "tool-vin",
-    "r1": 1,
-    "r2": 11,
-    "paid": 0
    }
   ],
   "events": [
@@ -1209,6 +1153,12 @@
     "event": "quota_strip_click",
     "entry": "local-garage",
     "n": 9
+   },
+   {
+    "day": "2026-12-19",
+    "event": "quota_pay_shown",
+    "entry": "car-card",
+    "n": 7
    },
    {
     "day": "2026-12-18",
@@ -1287,12 +1237,6 @@
     "event": "quota_strip_click",
     "entry": "local-garage",
     "n": 5
-   },
-   {
-    "day": "2026-12-06",
-    "event": "quota_strip_shown",
-    "entry": "report",
-    "n": 9
    },
    {
     "day": "2026-12-18",
@@ -1403,10 +1347,10 @@
     "n": 1
    },
    {
-    "day": "2026-12-06",
-    "event": "quota_strip_shown",
-    "entry": "article-field",
-    "n": 9
+    "day": "2026-12-19",
+    "event": "quota_pay_shown",
+    "entry": "tool-csdd",
+    "n": 2
    },
    {
     "day": "2026-12-13",
@@ -1421,12 +1365,6 @@
     "n": 15
    },
    {
-    "day": "2026-12-06",
-    "event": "quota_pay_shown",
-    "entry": "local-garage",
-    "n": 5
-   },
-   {
     "day": "2026-12-07",
     "event": "quota_strip_shown",
     "entry": "tool-csdd",
@@ -1436,13 +1374,19 @@
     "day": "2026-12-19",
     "event": "quota_strip_shown",
     "entry": "article-field",
-    "n": 2
+    "n": 4
    },
    {
     "day": "2026-12-11",
     "event": "quota_strip_shown",
     "entry": "report",
     "n": 7
+   },
+   {
+    "day": "2026-12-19",
+    "event": "quota_pay_shown",
+    "entry": "tool-vin",
+    "n": 2
    },
    {
     "day": "2026-12-09",
@@ -1517,10 +1461,10 @@
     "n": 15
    },
    {
-    "day": "2026-12-06",
-    "event": "quota_strip_shown",
-    "entry": "local-garage",
-    "n": 15
+    "day": "2026-12-19",
+    "event": "quota_pay_shown",
+    "entry": "card-house",
+    "n": 7
    },
    {
     "day": "2026-12-13",
@@ -1533,6 +1477,12 @@
     "event": "quota_pay_shown",
     "entry": "car-card",
     "n": 3
+   },
+   {
+    "day": "2026-12-19",
+    "event": "quota_pay_shown",
+    "entry": "garage",
+    "n": 2
    },
    {
     "day": "2026-12-17",
@@ -1551,12 +1501,6 @@
     "event": "quota_strip_shown",
     "entry": "car-card",
     "n": 3
-   },
-   {
-    "day": "2026-12-06",
-    "event": "quota_strip_shown",
-    "entry": "car-card",
-    "n": 8
    },
    {
     "day": "2026-12-11",
@@ -1661,6 +1605,12 @@
     "n": 2
    },
    {
+    "day": "2026-12-19",
+    "event": "quota_pay_shown",
+    "entry": "article-field",
+    "n": 8
+   },
+   {
     "day": "2026-12-18",
     "event": "quota_strip_shown",
     "entry": "car-card",
@@ -1691,15 +1641,15 @@
     "n": 10
    },
    {
-    "day": "2026-12-07",
-    "event": "quota_strip_shown",
-    "entry": "tool-vin",
+    "day": "2026-12-19",
+    "event": "quota_pay_shown",
+    "entry": "local-garage",
     "n": 11
    },
    {
-    "day": "2026-12-06",
-    "event": "quota_strip_click",
-    "entry": "local-garage",
+    "day": "2026-12-07",
+    "event": "quota_strip_shown",
+    "entry": "tool-vin",
     "n": 11
    },
    {
@@ -1727,12 +1677,6 @@
     "n": 12
    },
    {
-    "day": "2026-12-06",
-    "event": "quota_strip_shown",
-    "entry": "tool-vin",
-    "n": 13
-   },
-   {
     "day": "2026-12-16",
     "event": "quota_strip_click",
     "entry": "local-garage",
@@ -1743,6 +1687,12 @@
     "event": "quota_strip_shown",
     "entry": "local-garage",
     "n": 22
+   },
+   {
+    "day": "2026-12-19",
+    "event": "quota_pay_shown",
+    "entry": "select-home",
+    "n": 9
    },
    {
     "day": "2026-12-11",
@@ -1785,15 +1735,9 @@
     "event": "quota_strip_shown",
     "entry": "select-home",
     "n": 18
-   },
-   {
-    "day": "2026-12-17",
-    "event": "quota_strip_shown",
-    "entry": "local-garage",
-    "n": 15
    }
   ],
   "ph_ok": true,
-  "built_at": "2026-12-19T07:20:07Z"
+  "built_at": "2026-12-20T07:20:05Z"
  }
 }
