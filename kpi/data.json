@@ -1,10 +1,10 @@
 {
- "built_at": "2026-12-29T07:20:06Z",
+ "built_at": "2026-12-30T07:20:00Z",
  "weeks": [
   {
-   "start": "2026-12-21T22:00:00Z",
-   "end": "2026-12-28T22:00:00Z",
-   "label": "22.12–28.12",
+   "start": "2026-12-22T22:00:00Z",
+   "end": "2026-12-29T22:00:00Z",
+   "label": "23.12–29.12",
    "live": {
     "started": 0,
     "saw": 0,
@@ -67,9 +67,9 @@
    }
   },
   {
-   "start": "2026-12-14T22:00:00Z",
-   "end": "2026-12-21T22:00:00Z",
-   "label": "15.12–21.12",
+   "start": "2026-12-15T22:00:00Z",
+   "end": "2026-12-22T22:00:00Z",
+   "label": "16.12–22.12",
    "live": {
     "started": 0,
     "saw": 0,
@@ -132,9 +132,9 @@
    }
   },
   {
-   "start": "2026-12-07T22:00:00Z",
-   "end": "2026-12-14T22:00:00Z",
-   "label": "08.12–14.12",
+   "start": "2026-12-08T22:00:00Z",
+   "end": "2026-12-15T22:00:00Z",
+   "label": "09.12–15.12",
    "live": {
     "started": 0,
     "saw": 0,
@@ -197,9 +197,9 @@
    }
   },
   {
-   "start": "2026-11-30T22:00:00Z",
-   "end": "2026-12-07T22:00:00Z",
-   "label": "01.12–07.12",
+   "start": "2026-12-01T22:00:00Z",
+   "end": "2026-12-08T22:00:00Z",
+   "label": "02.12–08.12",
    "live": {
     "started": 0,
     "saw": 0,
@@ -262,9 +262,9 @@
    }
   },
   {
-   "start": "2026-11-23T22:00:00Z",
-   "end": "2026-11-30T22:00:00Z",
-   "label": "24.11–30.11",
+   "start": "2026-11-24T22:00:00Z",
+   "end": "2026-12-01T22:00:00Z",
+   "label": "25.11–01.12",
    "live": {
     "started": 0,
     "saw": 0,
@@ -327,28 +327,28 @@
    }
   },
   {
-   "start": "2026-11-16T22:00:00Z",
-   "end": "2026-11-23T22:00:00Z",
-   "label": "17.11–23.11",
+   "start": "2026-11-17T22:00:00Z",
+   "end": "2026-11-24T22:00:00Z",
+   "label": "18.11–24.11",
    "live": {
-    "started": 138,
-    "saw": 137,
-    "saved": 22,
-    "razbor_or_pdf": 22,
+    "started": 98,
+    "saw": 97,
+    "saved": 16,
+    "razbor_or_pdf": 16,
     "email": 2,
     "orders_any": 0,
     "paid_live": 0,
-    "returned_ph": 7
+    "returned_ph": 6
    },
    "live_garage": {
-    "started": 138,
-    "saw": 137,
-    "saved": 22,
-    "razbor_or_pdf": 22,
+    "started": 98,
+    "saw": 97,
+    "saved": 16,
+    "razbor_or_pdf": 16,
     "email": 2,
     "orders_any": 0,
     "paid_live": 0,
-    "returned_ph": 7
+    "returned_ph": 6
    },
    "live_catalog": {
     "started": 0,
@@ -361,24 +361,24 @@
     "returned_ph": 0
    },
    "live_lv": {
-    "started": 109,
-    "saw": 108,
-    "saved": 20,
-    "razbor_or_pdf": 20,
+    "started": 80,
+    "saw": 79,
+    "saved": 16,
+    "razbor_or_pdf": 16,
     "email": 2,
     "orders_any": 0,
     "paid_live": 0,
-    "returned_ph": 5
+    "returned_ph": 4
    },
    "live_lv_garage": {
-    "started": 109,
-    "saw": 108,
-    "saved": 20,
-    "razbor_or_pdf": 20,
+    "started": 80,
+    "saw": 79,
+    "saved": 16,
+    "razbor_or_pdf": 16,
     "email": 2,
     "orders_any": 0,
     "paid_live": 0,
-    "returned_ph": 5
+    "returned_ph": 4
    },
    "live_lv_catalog": {
     "started": 0,
@@ -393,8 +393,8 @@
   }
  ],
  "h012": {
-  "day": "2026-12-28",
-  "until": "2026-12-28T22:00:00+00:00",
+  "day": "2026-12-29",
+  "until": "2026-12-29T22:00:00+00:00",
   "h2": {
    "started": 290,
    "live_started": 167,
@@ -479,7 +479,7 @@
   },
   "min_live": 159,
   "need": 258,
-  "eta": "2027-01-29T07:42:40Z",
+  "eta": "2027-01-30T22:39:17Z",
   "stop": false,
   "split_broken": false
  },
@@ -545,7 +545,7 @@
    "email": 1,
    "paid_live": 0
   },
-  "people_until": "2026-12-28T22:00:00+00:00"
+  "people_until": "2026-12-29T22:00:00+00:00"
  },
  "quota123": {
   "ok": true,
@@ -643,73 +643,13 @@
     "r1": 0,
     "r2": 10,
     "paid": 0
-   },
-   {
-    "day": "2026-12-16",
-    "entry": "act-page",
-    "r1": 0,
-    "r2": 12,
-    "paid": 0
-   },
-   {
-    "day": "2026-12-16",
-    "entry": "article-field",
-    "r1": 0,
-    "r2": 2,
-    "paid": 0
-   },
-   {
-    "day": "2026-12-16",
-    "entry": "car-card",
-    "r1": 0,
-    "r2": 2,
-    "paid": 0
-   },
-   {
-    "day": "2026-12-16",
-    "entry": "report",
-    "r1": 0,
-    "r2": 4,
-    "paid": 0
-   },
-   {
-    "day": "2026-12-16",
-    "entry": "tool-csdd",
-    "r1": 0,
-    "r2": 15,
-    "paid": 0
-   },
-   {
-    "day": "2026-12-16",
-    "entry": "tool-vin",
-    "r1": 0,
-    "r2": 10,
-    "paid": 0
    }
   ],
   "events": [
    {
-    "day": "2026-12-16",
-    "event": "quota_strip_shown",
-    "entry": "tool-csdd",
-    "n": 18
-   },
-   {
-    "day": "2026-12-16",
-    "event": "quota_strip_shown",
-    "entry": "tool-vin",
-    "n": 13
-   },
-   {
     "day": "2026-12-19",
     "event": "quota_pay_shown",
     "entry": "tool-csdd",
-    "n": 2
-   },
-   {
-    "day": "2026-12-16",
-    "event": "quota_strip_shown",
-    "entry": "car-card",
     "n": 2
    },
    {
@@ -761,6 +701,12 @@
     "n": 1
    },
    {
+    "day": "2026-12-30",
+    "event": "quota_pay_shown",
+    "entry": "tool-csdd",
+    "n": 1
+   },
+   {
     "day": "2026-12-19",
     "event": "quota_strip_shown",
     "entry": "article-field",
@@ -770,6 +716,12 @@
     "day": "2026-12-19",
     "event": "quota_strip_shown",
     "entry": "report",
+    "n": 1
+   },
+   {
+    "day": "2026-12-29",
+    "event": "quota_pay_shown",
+    "entry": "tool-vin",
     "n": 1
    },
    {
@@ -815,22 +767,10 @@
     "n": 8
    },
    {
-    "day": "2026-12-16",
-    "event": "quota_strip_shown",
-    "entry": "article-field",
-    "n": 2
-   },
-   {
     "day": "2026-12-28",
     "event": "quota_pay_shown",
     "entry": "tool-csdd",
     "n": 1
-   },
-   {
-    "day": "2026-12-16",
-    "event": "quota_strip_shown",
-    "entry": "local-garage",
-    "n": 16
    },
    {
     "day": "2026-12-17",
@@ -878,7 +818,7 @@
     "day": "2026-12-29",
     "event": "quota_pay_shown",
     "entry": "report",
-    "n": 1
+    "n": 3
    },
    {
     "day": "2026-12-18",
@@ -971,12 +911,6 @@
     "n": 2
    },
    {
-    "day": "2026-12-16",
-    "event": "quota_strip_click",
-    "entry": "local-garage",
-    "n": 7
-   },
-   {
     "day": "2026-12-19",
     "event": "quota_pay_shown",
     "entry": "select-home",
@@ -987,15 +921,9 @@
     "event": "quota_pay_shown",
     "entry": "tool-csdd",
     "n": 1
-   },
-   {
-    "day": "2026-12-16",
-    "event": "quota_strip_shown",
-    "entry": "report",
-    "n": 6
    }
   ],
   "ph_ok": true,
-  "built_at": "2026-12-29T07:20:13Z"
+  "built_at": "2026-12-30T07:20:09Z"
  }
 }
